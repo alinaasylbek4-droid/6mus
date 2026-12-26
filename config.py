@@ -1,2 +1,1 @@
 PRECISION=4
-
